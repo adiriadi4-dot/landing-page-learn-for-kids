@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Learn For Kids Pro — International 6-UN-Language Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --primary: #2563eb;
+      --primary-dark: #1e3a8a;
+      --purple: #7c3aed;
+      --pink: #db2777;
+      --success: #16a34a;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Nunito", sans-serif;
+      background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 40%, #ffffff 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+
+    /* HEADER / HERO */
+    .hero {
+      text-align: center;
+      padding: 40px 16px 30px;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e3a8a;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      border: 1.5px solid #93c5fd;
+    }
+
+    .hero h1 {
+      font-family: "Fredoka", sans-serif;
+      font-size: 36px;
+      color: var(--primary-dark);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0 auto 24px;
+    }
+
+    /* PRICING CARD */
+    .pricing-card {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #7c3aed 100%);
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(30, 58, 138, 0.25);
+      margin: 20px 0 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card::after {
+      content: "PRO";
+      position: absolute;
+      right: -30px;
+      top: 20px;
+      background: #fbbf24;
+      color: #78350f;
+      font-family: "Fredoka", sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 40px;
+      transform: rotate(45deg);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+    .price-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .old-price {
+      font-size: 24px;
+      text-decoration: line-through;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .new-price {
+      font-family: "Fredoka", sans-serif;
+      font-size: 52px;
+      font-weight: 700;
+      color: #fef08a;
+    }
+
+    .btn-buy-lg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+      color: #ffffff;
+      font-family: "Fredoka", sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      padding: 16px 36px;
+      border-radius: 16px;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(219, 39, 119, 0.4);
+      transition: transform 0.15s ease;
+      margin-top: 10px;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn-buy-lg:hover {
+      transform: translateY(-2px);
+    }
+
+    /* FEATURES GRID */
+    .section-title {
+      font-family: "Fredoka", sans-serif;
+      font-size: 26px;
+      color: var(--primary-dark);
+      text-align: center;
+      margin: 40px 0 24px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+
+    .feature-box {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .feature-icon {
+      font-size: 38px;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .feature-box h3 {
+      font-family: "Fredoka", sans-serif;
+      font-size: 18px;
+      color: var(--primary-dark);
+      margin: 0 0 8px;
+    }
+
+    .feature-box p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Q&A SECTION */
+    .qa-box {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 12px;
+    }
+
+    .qa-box h4 {
+      font-family: "Fredoka", sans-serif;
+      font-size: 16.5px;
+      color: #1e293b;
+      margin: 0 0 6px;
+    }
+
+    .qa-box p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid #e2e8f0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 28px; }
+      .new-price { font-size: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <span class="badge-pill">✨ International Edition (6 Official UN Languages)</span>
+      <h1>Learn For Kids Pro</h1>
+      <p>Aplikasi web interaktif serba lengkap untuk anak-anak: Latihan Menulis (Handwriting), Phonics & Membaca 1000+ Kata, Kalkulator Hitung (+ − × ÷), Kuis Mobile/Tablet, serta Unduhan PDF A4 Siap Cetak.</p>
+    </header>
+
+    <!-- PRICING BOX -->
+    <div class="pricing-card">
+      <div style="font-family:'Fredoka',sans-serif;font-size:20px;letter-spacing:1px;color:#fef08a;">SPECIAL LIFETIME LICENSE</div>
+      <div class="price-wrap">
+        <span class="old-price">$19.99</span>
+        <span class="new-price">$12.99</span>
+      </div>
+      <p style="font-size:14px;opacity:0.95;margin:0 0 16px;">Mendukung hingga <strong>3 Akun Perangkat/Email</strong> otomatis + Akses Selamanya (Lifetime Updates).</p>
+      
+      <a href="https://muhammadriadi.gumroad.com/l/learn-for-kids-pro" target="_blank" rel="noopener" class="btn-buy-lg">
+        🛒 Dapatkan Akses Sekarang di Gumroad
+      </a>
+    </div>
+
+    <!-- MAIN FEATURES -->
+    <h2 class="section-title">🌟 Fitur Unggulan Learn For Kids Pro</h2>
+    <div class="features-grid">
+      <div class="feature-box">
+        <span class="feature-icon">✍️</span>
+        <h3>Modul Menulis & Tracing</h3>
+        <p>Latihan menebalkan huruf kapital/kecil (Aa-Zz), angka (1-50), dan kosakata sesuai jenjang dengan garis bantu interaktif.</p>
+      </div>
+      <div class="feature-box">
+        <span class="feature-icon">📖</span>
+        <h3>1,000+ Kata & Phonics</h3>
+        <p>Dilengkapi pemecah suku kata (syllables) dan audio natural AI yang disesuaikan dengan 6 bahasa resmi PBB (Inggris, Prancis, Spanyol, Arab, Mandarin, Rusia).</p>
+      </div>
+      <div class="feature-box">
+        <span class="feature-icon">🧮</span>
+        <h3>Generator Aritmatika (+ − × ÷)</h3>
+        <p>Buat soal penjumlahan, pengurangan, perkalian, dan pembagian otomatis lengkap dengan lembar jawaban (Teacher Key) & PDF A4.</p>
+      </div>
+      <div class="feature-box">
+        <span class="feature-icon">🏆</span>
+        <h3>Kuis Mobile & Sertifikat</h3>
+        <p>Uji kemampuan anak lewat kuis interaktif berformat skor dan berikan Sertifikat Penghargaan resmi berstandar A4 Landscape.</p>
+      </div>
+    </div>
+
+    <!-- Q&A SECTION -->
+    <h2 class="section-title">❓ Pertanyaan yang Sering Diajukan (Q&A)</h2>
+    
+    <div class="qa-box">
+      <h4>1. Apakah aplikasi ini perlu diinstal atau diunduh?</h4>
+      <p>Tidak perlu. Ini adalah aplikasi web berbasis HTML mandiri yang sangat ringan. Anda bisa membukanya langsung via browser HP, tablet, atau laptop, serta dapat diunduh untuk penggunaan offline.</p>
+    </div>
+
+    <div class="qa-box">
+      <h4>2. Berapa banyak perangkat atau akun yang didukung dalam satu lisensi?</h4>
+      <p>Setiap lisensi mendukung otomatis hingga <strong>3 akun email berbeda</strong> (misalnya untuk 3 anak atau 3 perangkat berbeda di rumah).</p>
+    </div>
+
+    <div class="qa-box">
+      <h4>3. Bagaimana cara mengakses aplikasi setelah pembelian di Gumroad?</h4>
+      <p>Setelah pembayaran berhasil di Gumroad, Anda akan langsung mendapatkan tautan akses aplikasi beserta panduan singkat untuk memasukkan email pembelian Anda.</p>
+    </div>
+
+    <!-- FOOTER CTA -->
+    <div style="text-align:center;margin-top:40px;">
+      <a href="https://muhammadriadi.gumroad.com/l/learn-for-kids-pro" target="_blank" rel="noopener" class="btn-buy-lg">
+        🚀 Beli Lisensi Resmi ($12.99)
+      </a>
+    </div>
+
+    <footer>
+      &copy; 2026 Learn For Kids Pro — International Edition. All Rights Reserved.
+    </footer>
+  </div>
+
+</body>
+</html>
